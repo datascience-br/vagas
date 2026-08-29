@@ -10,6 +10,8 @@ Espaço para a divulgação de vagas para desenvolvedores, estatísticos, matem�
 
  * Vagas disponíveis em https://github.com/datascience-br/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas da Data Science Brasil no openings.dev](https://openings.dev/communities/datascience-br/vagas). Cada resultado continua levando à issue original neste repositório.
+
 ### :office: Cadastrando uma vaga
 
 1. Abra uma **issue** e, no titulo desta _issue_, coloque o nome da cidade entre colchetes seguido do nome da vaga e nome da empresa.
